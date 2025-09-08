@@ -1,0 +1,182 @@
+/* Font & Reset */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f8f9fb;
+  color: #333;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  padding: 15px 30px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+  color: #1a73e8;
+}
+
+.navbar a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-right input {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.icons span {
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+/* Dashboard Section */
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+/* Progress Circle Placeholder */
+.progress-circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 8px solid #1a73e8;
+  border-top-color: #dcdcdc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 20px;
+  margin: 0 auto 10px auto;
+}
+
+/* Course List */
+.course-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px 0;
+}
+
+.course-list li {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.course-list span {
+  font-weight: 600;
+  color: #1a73e8;
+}
+
+/* Badges */
+.badges {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.badges img {
+  width: 40px;
+  height: 40px;
+}
+
+/* Suggestions */
+.suggestions h2 {
+  margin-bottom: 20px;
+}
+
+.suggestions .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.suggestions .card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.suggestions .card h3 {
+  margin: 10px 0 5px 0;
+}
+
+.suggestions .card button {
+  background: #1a73e8;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Footer */
+.footer {
+  background: #fff;
+  padding: 15px 30px;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: #444;
+}
+
+.socials span {
+  margin-left: 10px;
+  cursor: pointer;
+}

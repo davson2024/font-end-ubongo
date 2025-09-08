@@ -1,0 +1,157 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #f9f9f9;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 15px 30px;
+  border-bottom: 1px solid #ddd;
+}
+.navbar .logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #0077ff;
+}
+.navbar nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+.navbar nav ul li a {
+  text-decoration: none;
+  color: #333;
+}
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.search {
+  padding: 5px 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+.btn-login {
+  padding: 8px 15px;
+  background: #0077ff;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Main layout */
+.main-container {
+  display: flex;
+  padding: 30px;
+  gap: 30px;
+}
+
+/* Sidebar filtres */
+.filters {
+  width: 250px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+.filters h3 {
+  margin-bottom: 20px;
+}
+.filter-group {
+  margin-bottom: 20px;
+}
+.filter-group h4 {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #444;
+}
+.filter-group ul {
+  list-style: none;
+}
+.filter-group ul li {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+/* Courses grid */
+.courses {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  flex: 1;
+}
+.course-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.course-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+.course-card h3 {
+  font-size: 16px;
+}
+.course-card p {
+  font-size: 14px;
+  color: #555;
+}
+.tags {
+  display: flex;
+  gap: 10px;
+  font-size: 12px;
+}
+.tags span {
+  background: #eef3ff;
+  padding: 3px 8px;
+  border-radius: 5px;
+  color: #0077ff;
+}
+.duration {
+  font-size: 13px;
+  font-weight: bold;
+  color: #333;
+}
+.btn {
+  margin-top: auto;
+  display: inline-block;
+  padding: 8px 12px;
+  background: #0077ff;
+  color: #fff;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 5px;
+}
+
+/* Footer */
+.footer {
+  background: #fff;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #ddd;
+}
+.footer-links a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: #333;
+}
+.made {
+  font-size: 13px;
+  color: #666;
+}
